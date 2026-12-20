@@ -145,10 +145,11 @@ erDiagram
 | No. | Penggunaan | Keterangan | Contoh Prompt |
 | --- | --- | --- | --- |
 | 1 | Frontend Development | Membantu menyusun struktur file apa saja yang dibutuhkan untuk halaman aplikasi. | "Aku akan membuat frontend web Penny, file apa saja yang dibutuhkan?" (disertai struktur backend dan deskripsi web) |
-| 2 | Backend Development |  |  |
+| 2 | Backend Development | Membantu memberi pencerahan terkait kebingungan tentang database ataupun cara kerja token auth | ""Kalau user dihapus, kutaruh ON DELETE CASCADE biar datanya bisa ikut kehapus. Dampaknya apa kalau dipake di tabel transaction?" |
 | 3 | Debugging | Membantu menganalisis error yang terjadi. | "Ketika dites oleh teman saya terjadi error seperti berikut (keterangan error), apa yang salah dari kode?" |
 | 4 | Memahami penggunaan PWA | Membantu memahami penggunaan PWA pada web Penny. | "File apa saja yang menggunakan PWA?" |
 | 5 | Chart.js | Memahami penggunaan chart.js. | "Chart.js digunakan untuk apa? Apakah hanya ada di dashboard? Apakah perlu dibuat sebagai file terpisah?" |
+| 6 | Deployment | Membantu next step setelah domain aktif | (https://share.gemini.google/oSCdhUChS217) |
 
 | | |
 | --- | --- |
