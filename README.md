@@ -154,4 +154,4 @@ erDiagram
 | | |
 | --- | --- |
 | URL Web | (https://penny.freedev.app) |
-| Video demo | |
+| Video demo | https://youtu.be/9mXErrvM-rU |
