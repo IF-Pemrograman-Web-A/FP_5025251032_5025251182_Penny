@@ -242,7 +242,7 @@ h2 {
 
 .wallet-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(163px, 1fr));
     gap: 17px;
 }
 
@@ -954,6 +954,8 @@ button:disabled {
     .feature-panel {
         padding: 18px;
     }
+
+
 }
 
 /* RESPONSIVE MOBILE */
@@ -965,6 +967,10 @@ button:disabled {
 
     .chart-container {
         height: 260px;
+    }
+
+    .wallet-grid {
+        grid-template-columns: 3fr;
     }
 }
 
