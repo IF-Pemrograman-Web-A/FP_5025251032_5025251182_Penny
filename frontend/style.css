@@ -955,7 +955,9 @@ button:disabled {
         padding: 18px;
     }
 
-
+    .wallet-grid {
+        grid-template-columns: 3fr;
+    }
 }
 
 /* RESPONSIVE MOBILE */
